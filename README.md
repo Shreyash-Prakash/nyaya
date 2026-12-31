@@ -10,7 +10,7 @@ Nyaya is a static, browser based search library for three Indian criminal law Ac
 | BNSS | Criminal procedure | 531 |
 | BSA | Evidence | 170 |
 
-The current library contains 1,059 numbered sections in total. Search ranks matches in section titles and provision text, supports Act filters and direct section lookup, and shows readable provision text, a copyable citation, and a source link with a PDF page reference when available. The interface works on desktop and mobile screens without a framework or build step for the website.
+The current library contains 1,059 numbered sections in total. Search supports everyday wording, topic suggestions, Act filters, and direct section lookup. Results explain the match and show readable provision text, a copyable citation, and a source link with a PDF page reference when available. Spelling recovery and short clarification prompts help with some ambiguous searches. The interface works on desktop and mobile screens without a framework or build step for the website.
 
 ## Run locally
 
@@ -24,7 +24,9 @@ Nyaya is for research and learning. It does not provide legal advice.
 
 ## Repository layout
 
-- `index.html` — responsive search interface and client side search logic.
+- `index.html` and `app.js` — responsive interface, results, and interactions.
+- `search-engine.js`, `common-topics.js`, `search-recovery.js`, and `suggestions.js` — search ranking, topic hints, corrections, and suggestions.
+- `performance.js` and `PERFORMANCE.md` — local browser diagnostics and a measured performance report.
 - `law-library.js` and `central-law-library.js` — checked source records used by the data builder.
 - `law-data.js` — compact generated dataset loaded by the site.
 - `law-pages.js` — source PDF page mapping used for deep links.
